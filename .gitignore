@@ -1,0 +1,30 @@
+# Allow-list ("gitallow") pattern: ignore everything, then re-include
+# explicitly what is tracked. New top-level paths must be added here.
+*
+!*/
+
+# Root files
+!/.gitignore
+!/.editorconfig
+!/README.md
+!/CHANGELOG.md
+!/SECURITY.md
+!/CODE_OF_CONDUCT.md
+!/LICENSE.md
+!/REUSE.toml
+!/LICENSES/**
+!/justfile
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/wrangler.toml
+
+# Source trees
+!/src/**
+!/test/**
+!/.github/**
+
+# Never tracked, even inside allowed trees
+node_modules/
+.wrangler/
+.dev.vars

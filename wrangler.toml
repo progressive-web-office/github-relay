@@ -1,0 +1,15 @@
+# Cloudflare Worker: the relay of the GitHub device flow (GIT-022).
+name = "pwo-github-relay"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+# The origins of Progressive Web Office (the site, and the local test servers).
+ALLOWED_ORIGINS = "https://progressive-web-office.github.io,http://localhost:4173,http://localhost:5173"
+# The client id of the GitHub App "Progressive Web Office" (public), set once the App is created.
+CLIENT_ID = ""
+
+# Nothing of the requests is logged.
+[observability]
+enabled = false
