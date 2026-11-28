@@ -8,7 +8,7 @@ workers_dev = true
 # The origins of Progressive Web Office (the site, and the local test servers).
 ALLOWED_ORIGINS = "https://progressive-web-office.github.io,http://localhost:4173,http://localhost:5173"
 # The client id of the GitHub App "Progressive Web Office" (public), set once the App is created.
-CLIENT_ID = ""
+CLIENT_ID = "Iv23li1wSwIgpY3rrPRE"
 
 # Nothing of the requests is logged.
 [observability]
